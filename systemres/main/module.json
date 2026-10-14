@@ -10010,6 +10010,24 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.vehicle.CLUSTER_INFO_GET",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.0.1",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.CLUSTER_INFO_SET",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.0.1",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.SOFTBUS_MANAGER_RESOURCE",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
