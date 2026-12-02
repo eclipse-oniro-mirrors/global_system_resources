@@ -9498,6 +9498,15 @@
                 "distributedSceneEnable": false
             },
             {
+				"name": "ohohos.permission.SUBSCRIBE_ECG_MEASURE_ABILITY",
+				"grantMode": "system_grant",
+				"availableLevel": "system_basic",
+				"since": "26.1.0",
+				"deprecated": "",
+				"provisionEnable": true,
+				"distributedSceneEnable": false
+			},
+            {
                 "name": "ohos.permission.CAPTURE_PLAYBACK_DOWNLINK",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
