@@ -9498,7 +9498,7 @@
                 "distributedSceneEnable": false
             },
             {
-				"name": "ohohos.permission.SUBSCRIBE_ECG_MEASURE_ABILITY",
+				"name": "ohos.permission.SUBSCRIBE_ECG_MEASURE_ABILITY",
 				"grantMode": "system_grant",
 				"availableLevel": "system_basic",
 				"since": "26.1.0",
