@@ -3534,6 +3534,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"تەرجىمە",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

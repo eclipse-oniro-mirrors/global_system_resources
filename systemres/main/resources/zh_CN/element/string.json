@@ -4136,7 +4136,10 @@
         },
         {
             "name":"text_translate_input",
-            "value":"快捷翻译"
+            "value":"快捷翻译",
+            "attr":{
+                "priority":"translate"
+            }
         },
         {
             "name":"title_camera_effect_available",

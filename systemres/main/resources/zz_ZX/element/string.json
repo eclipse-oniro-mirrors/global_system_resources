@@ -2735,6 +2735,10 @@
         {
             "name":"access_audio_control",
             "value":"[TS_1255253]_PlayCast"
+        },
+        {
+            "name":"text_translate_input",
+            "value":"[TS_1288858]_Translate text"
         }
     ]
 }

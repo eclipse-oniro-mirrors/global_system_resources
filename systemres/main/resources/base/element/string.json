@@ -4369,7 +4369,10 @@
         },
         {
             "name":"text_translate_input",
-            "value":"Translate input"
+            "value":"Translate text",
+            "attr":{
+                "priority":"translate"
+            }
         },
         {
             "name":"title_camera_effect_available",

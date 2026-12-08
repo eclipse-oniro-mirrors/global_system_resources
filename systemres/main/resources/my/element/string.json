@@ -3531,6 +3531,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"စာသားကို ဘာသာပြန်ရန်",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

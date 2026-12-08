@@ -3569,6 +3569,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"텍스트 번역",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

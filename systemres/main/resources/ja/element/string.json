@@ -3569,6 +3569,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"テキストを翻訳",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

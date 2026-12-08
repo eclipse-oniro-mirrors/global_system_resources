@@ -3531,6 +3531,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"แปลข้อความ",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
