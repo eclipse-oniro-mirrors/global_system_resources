@@ -1650,6 +1650,33 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.cli.MANAGE_WIFI_TOGGLE",
+                "grantMode": "user_grant",
+                "availableLevel": "system_core",
+                "since": "26.0.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.cli.MANAGE_WIFI_SCAN",
+                "grantMode": "user_grant",
+                "availableLevel": "system_basic",
+                "since": "26.0.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.cli.MANAGE_WIFI_CONNECT",
+                "grantMode": "user_grant",
+                "availableLevel": "system_core",
+                "since": "26.0.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.MEDIA_LOCATION",
                 "grantMode": "user_grant",
                 "availableLevel": "normal",
@@ -8676,10 +8703,10 @@
             {
                 "name": "ohos.permission.DCAS_OTA_PERMISSION",
                 "grantMode": "system_grant",
-                "availableLevel": "system_basic",
-                "since": 24,
+                "availableLevel": "normal",
+                "since": "26.0.0",
                 "deprecated": "",
-                "provisionEnable": true,
+                "provisionEnable": false,
                 "distributedSceneEnable": false
             },
             {
@@ -9355,7 +9382,7 @@
                 "name": "ohos.permission.vehicle.MDCS_SEAMLESS_SHOW",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
-                "since": "26.0.0",
+                "since": "26.0.1",
                 "deprecated": "",
                 "provisionEnable": true,
                 "distributedSceneEnable": false
@@ -9497,6 +9524,15 @@
                 "provisionEnable": true,
                 "distributedSceneEnable": false
             },
+            {
+				"name": "ohos.permission.SUBSCRIBE_ECG_MEASURE_ABILITY",
+				"grantMode": "system_grant",
+				"availableLevel": "system_basic",
+				"since": "26.1.0",
+				"deprecated": "",
+				"provisionEnable": true,
+				"distributedSceneEnable": false
+			},
             {
                 "name": "ohos.permission.CAPTURE_PLAYBACK_DOWNLINK",
                 "grantMode": "system_grant",
@@ -10095,6 +10131,24 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.vehicle.CLUSTER_INFO_GET",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.0.1",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.CLUSTER_INFO_SET",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.0.1",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.SOFTBUS_MANAGER_RESOURCE",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
@@ -10496,17 +10550,6 @@
                 "distributedSceneEnable": false
             },
             {
-                "name": "ohos.permission.ALLOW_CROSS_APP_IPC",
-                "grantMode": "system_grant",
-                "availableLevel": "system_basic",
-                "since": "26.0.1",
-                "deprecated": "",
-                "provisionEnable": true,
-                "distributedSceneEnable": false,
-                "hasValue": true,
-                "deviceTypes": ["2in1"]
-            },
-            {
                 "name": "ohos.permission.vehicle.AALE_LIGHTRES_SERVICE",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
@@ -10608,6 +10651,25 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.ALLOW_PROFESSION_UPGRADE",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false,
+                "deviceTypes": ["2in1", "tablet"]
+            },
+            {
+                "name": "ohos.permission.ACCESS_SECURE_AIGATEWAY",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.SCAN_SIDELOAD_ABILITY",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
@@ -10645,6 +10707,24 @@
             },
             {
                 "name": "ohos.permission.SUPPORT_HIGH_PRIORITY_STARTUP",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.MOUNT_SANDBOX_SETTINGS",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.FCM_P2P_ADMISSION",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
                 "since": "26.1.0",

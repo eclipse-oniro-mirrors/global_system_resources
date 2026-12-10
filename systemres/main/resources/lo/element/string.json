@@ -3527,6 +3527,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"ແປຂໍ້ຄວາມ",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

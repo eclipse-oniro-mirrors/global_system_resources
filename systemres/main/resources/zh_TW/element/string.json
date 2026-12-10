@@ -3534,6 +3534,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"快速翻譯",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

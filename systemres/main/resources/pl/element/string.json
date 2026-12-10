@@ -3527,6 +3527,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"Przetłumacz tekst",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
