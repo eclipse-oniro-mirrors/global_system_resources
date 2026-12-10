@@ -3538,6 +3538,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"མྱུར་བདེའི་ཡིག་སྒྱུར།",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

@@ -3570,6 +3570,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"ترجمة النص",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
