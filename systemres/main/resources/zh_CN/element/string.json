@@ -4168,6 +4168,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"可调整XMAGE风格、美颜等摄像头效果",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
