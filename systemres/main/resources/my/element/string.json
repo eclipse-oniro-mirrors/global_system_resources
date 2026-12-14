@@ -3538,6 +3538,34 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"ကင်မရာ ဆက်တင်ကို ချိန်ညှိရန်",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"ဗီဒီယိုခေါ်ဆိုမှုများရှိ အလှပြင်ဆင်မှုအဆင့်နှင့် XMAGE စတိုင်ကို ချိန်ညှိပါ။",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"လျစ်လျူရှုရန်",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"ဆက်တင်",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

@@ -3576,6 +3576,34 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"Настройка параметров камеры",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"Настройте эффект украшения и стиль XMAGE в видеовызовах.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"Пропустить",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"Настройки",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

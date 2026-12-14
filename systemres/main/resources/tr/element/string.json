@@ -3534,6 +3534,34 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"Kamera ayarlarını düzenleyin",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"Görüntülü aramalarda güzelleştirme seviyesini ve XMAGE stilini ayarlayın.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"Yok say",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"Ayarlar",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
