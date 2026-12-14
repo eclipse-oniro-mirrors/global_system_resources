@@ -9783,7 +9783,7 @@
                 "availableLevel": "system_basic",
                 "since": "26.1.0",
                 "deprecated": "",
-                "provisionEnable": false,
+                "provisionEnable": true,
                 "distributedSceneEnable": false
             },
             {
@@ -9792,7 +9792,7 @@
                 "availableLevel": "system_basic",
                 "since": "26.1.0",
                 "deprecated": "",
-                "provisionEnable": false,
+                "provisionEnable": true,
                 "distributedSceneEnable": false
             },
             {
