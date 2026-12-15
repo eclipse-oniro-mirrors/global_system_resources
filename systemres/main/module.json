@@ -4677,6 +4677,33 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.ACCESS_DDK_AUDIO",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": 18,
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.ACCESS_DDK_NETWORK",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": 18,
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.ACCESS_DDK_BLOCKSTORAGE",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": 18,
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER",
                 "grantMode": "system_grant",
                 "availableLevel": "normal",
