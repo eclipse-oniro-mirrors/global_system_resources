@@ -4401,6 +4401,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Adjust camera effects including beauty and XMAGE style",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
