@@ -973,6 +973,10 @@
             "value": "$float:ohos_id_elements_margin_horizontal_l"
         },
         {
+            "name": "sheet_title_text_vertical_margin",
+            "value": "$float:ohos_id_elements_margin_horizontal_l"
+        },
+        {
             "name": "sheet_title_font_weight",
             "value": "9.0"
         },
