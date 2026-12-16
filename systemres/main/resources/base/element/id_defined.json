@@ -40532,6 +40532,11 @@
             "type": "string",
             "name": "summary_camera_live_stream_effect_available",
             "order": 8021
+        },
+        {
+            "type": "string",
+            "name": "text_optimizing_system",
+            "order": 8022
         }
     ]
 }

@@ -4175,6 +4175,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_optimizing_system",
+            "value":"正在优化系统%d%%",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
