@@ -40535,7 +40535,7 @@
         },
         {
             "type": "string",
-            "name": "text_optimizing_system",
+            "name": "bootanimation_optimizing_system",
             "order": 8022
         }
     ]

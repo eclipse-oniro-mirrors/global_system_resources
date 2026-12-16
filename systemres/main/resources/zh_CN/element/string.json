@@ -4177,7 +4177,7 @@
             }
         },
         {
-            "name":"text_optimizing_system",
+            "name":"bootanimation_optimizing_system",
             "value":"正在优化系统 %d%%"
         }
     ]
