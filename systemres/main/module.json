@@ -8403,6 +8403,33 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.vehicle.GET_SYSTEM_VERSION_INFO",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.CONTROL_OTA_HMI",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.CONTROL_APP_DEVICE_INSTALL",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.SCAN_REMEDIATE_VIRUS",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
