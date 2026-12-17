@@ -7835,6 +7835,15 @@
                 "provisionEnable": true,
                 "distributedSceneEnable": false
             },
+            {
+                "name": "ohos.permission.MANAGE_SCREEN_TIME_GUARD",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": 20,
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
 			{
                 "name": "ohos.permission.ENTERPRISE_DATA_IDENTIFY_FILE",
                 "grantMode": "system_grant",
