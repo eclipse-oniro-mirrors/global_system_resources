@@ -925,6 +925,10 @@
             "value": "32.0vp"
         },
         {
+            "name": "sheet_title_text_vertical_margin",
+            "value": "32.0vp"
+        },
+        {
             "name": "window_close_icon_width",
             "value": "32.0vp"
         },

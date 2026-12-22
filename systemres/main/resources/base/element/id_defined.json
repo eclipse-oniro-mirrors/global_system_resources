@@ -40527,6 +40527,16 @@
             "type": "string",
             "name": "beauty_ignore",
             "order": 8020
+        },
+        {
+            "type": "string",
+            "name": "summary_camera_live_stream_effect_available",
+            "order": 8021
+        },
+        {
+            "type": "float",
+            "name": "sheet_title_text_vertical_margin",
+            "order": 8022
         }
     ]
 }

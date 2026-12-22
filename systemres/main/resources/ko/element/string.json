@@ -3576,6 +3576,34 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"카메라 설정 조정",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"영상 통화에서 뷰티 레벨과 XMAGE 스타일을 조정합니다.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"무시",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"설정",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

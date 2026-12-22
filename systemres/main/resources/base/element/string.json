@@ -4376,21 +4376,21 @@
         },
         {
             "name":"title_camera_effect_available",
-            "value":"Camera effects available",
+            "value":"Adjust camera settings",
             "attr":{
                 "priority":"translate"
             }
         },
         {
             "name":"summary_camera_effect_available",
-            "value":"Adjust beauty and XIMAGE style in video calls",
+            "value":"Adjust beautification level and XMAGE style in video calls.",
             "attr":{
                 "priority":"translate"
             }
         },
         {
             "name":"beauty_settings",
-            "value":"Go to Settings",
+            "value":"Settings",
             "attr":{
                 "priority":"translate"
             }
@@ -4398,6 +4398,13 @@
         {
             "name":"beauty_ignore",
             "value":"Ignore",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Adjust camera effects including beauty and XMAGE style",
             "attr":{
                 "priority":"translate"
             }

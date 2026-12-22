@@ -3576,6 +3576,34 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"Điều chỉnh cài đặt máy ảnh",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"Điều chỉnh mức độ làm đẹp và phong cách XMAGE trong cuộc gọi video.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"Bỏ qua",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"Cài đặt",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
