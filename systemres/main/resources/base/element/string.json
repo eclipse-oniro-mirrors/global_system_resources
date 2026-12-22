@@ -4412,6 +4412,10 @@
         {
             "name":"bootanimation_optimizing_system",
             "value":"Optimizing the system %s"
+        },
+        {
+            "name":"edm_operate_prohibit_tip",
+            "value":"This operation is prohibited by enterprise management."
         }
     ]
 }
