@@ -7835,6 +7835,15 @@
                 "provisionEnable": true,
                 "distributedSceneEnable": false
             },
+            {
+                "name": "ohos.permission.MANAGE_SCREEN_TIME_GUARD",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": 20,
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
 			{
                 "name": "ohos.permission.ENTERPRISE_DATA_IDENTIFY_FILE",
                 "grantMode": "system_grant",
@@ -8394,6 +8403,33 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.vehicle.GET_SYSTEM_VERSION_INFO",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.CONTROL_OTA_HMI",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.vehicle.CONTROL_APP_DEVICE_INSTALL",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.SCAN_REMEDIATE_VIRUS",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
@@ -8651,24 +8687,6 @@
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
                 "since": "26.0.0",
-                "deprecated": "",
-                "provisionEnable": true,
-                "distributedSceneEnable": false
-            },
-            {
-                "name": "ohos.permission.ENCRYPT_VOLUME_MANAGER",
-                "grantMode": "system_grant",
-                "availableLevel": "system_basic",
-                "since": 24,
-                "deprecated": "",
-                "provisionEnable": true,
-                "distributedSceneEnable": false
-            },
-            {
-                "name": "ohos.permission.ODD_MANAGER",
-                "grantMode": "system_grant",
-                "availableLevel": "system_basic",
-                "since": 24,
                 "deprecated": "",
                 "provisionEnable": true,
                 "distributedSceneEnable": false
@@ -9791,6 +9809,24 @@
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
                 "since": "26.0.1",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.DELETE_MODEL_FILE",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
+                "name": "ohos.permission.ACCESS_MODEL_FILE",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
                 "deprecated": "",
                 "provisionEnable": true,
                 "distributedSceneEnable": false
