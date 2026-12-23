@@ -4408,6 +4408,10 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"bootanimation_optimizing_system",
+            "value":"Optimizing the system %s"
         }
     ]
 }

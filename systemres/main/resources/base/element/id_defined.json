@@ -40537,6 +40537,11 @@
             "type": "float",
             "name": "sheet_title_text_vertical_margin",
             "order": 8022
+        },
+        {
+            "type": "string",
+            "name": "bootanimation_optimizing_system",
+            "order": 8023
         }
     ]
 }
