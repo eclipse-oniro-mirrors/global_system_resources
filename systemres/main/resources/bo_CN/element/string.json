@@ -3538,6 +3538,41 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"མྱུར་བདེའི་ཡིག་སྒྱུར།",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"བརྙན་མིག་གི་ཁྱད་ནུས་སྙོམ་སྒྲིག་བྱ་ཆོག",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"བརྙན་ཟློས་ཁ་པར་གཏོང་བའི་སྐབས་སུ། མཛེས་བཟོ་དང་ XMAGE ཁྱད་ཆོས་སྙོམ་སྒྲིག་བྱ་ཆོག",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"སྣང་མེད་གཏོང་།",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"སྒྲིག་འགོད་བྱེད་དུ་འགྲོ།",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

@@ -3527,6 +3527,41 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"Przetłumacz tekst",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"Dostosuj ustawienia aparatu",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"Dostosuj poziom upiększenia i styl XMAGE w rozmowach wideo.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"Ignoruj",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"Ustawienia",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

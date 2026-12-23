@@ -2735,6 +2735,26 @@
         {
             "name":"access_audio_control",
             "value":"[TS_1255253]_PlayCast"
+        },
+        {
+            "name":"text_translate_input",
+            "value":"[TS_1288858]_Translate text"
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"[TS_1294836]_Adjust camera settings"
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"[TS_1294835]_Adjust beautification level and XMAGE style in video calls."
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"[TS_1294837]_Ignore"
+        },
+        {
+            "name":"beauty_settings",
+            "value":"[TS_1294834]_Settings"
         }
     ]
 }

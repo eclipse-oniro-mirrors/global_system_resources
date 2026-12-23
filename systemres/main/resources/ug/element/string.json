@@ -3534,6 +3534,41 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"تەرجىمە",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"كامېرا ئۈنۈمىنى تەڭشەش",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"سىنلىق چاقىرىقتا گۈزەللەشتۈرۈش ئۈنۈمى ۋە XMAGE ئۇسلۇبنى تەڭشىسىڭىز بولىدۇ.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"كېيىنچە",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"تەڭشەك",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

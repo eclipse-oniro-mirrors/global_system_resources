@@ -3527,6 +3527,41 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"ແປຂໍ້ຄວາມ",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"ປັບການຕັ້ງຄ່າກ້ອງຖ່າຍຮູບ",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"ປັບລະດັບຄວາມງາມ ແລະ ຮູບແບບ XMAGE ໃນການໂທວິດີໂອ.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"ບໍ່ສົນໃຈ",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"ການຕັ້ງຄ່າ",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

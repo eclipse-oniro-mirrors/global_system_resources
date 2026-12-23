@@ -3569,6 +3569,41 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"text_translate_input",
+            "value":"Traduire le texte",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"title_camera_effect_available",
+            "value":"Ajuster les paramètres de l'appareil photo",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"summary_camera_effect_available",
+            "value":"Ajuster le niveau d'embellissement et le style XMAGE dans les appels vidéo.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_ignore",
+            "value":"Ignorer",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"beauty_settings",
+            "value":"Paramètres",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

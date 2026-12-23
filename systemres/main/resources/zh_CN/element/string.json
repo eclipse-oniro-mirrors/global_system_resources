@@ -4136,7 +4136,10 @@
         },
         {
             "name":"text_translate_input",
-            "value":"快捷翻译"
+            "value":"快捷翻译",
+            "attr":{
+                "priority":"translate"
+            }
         },
         {
             "name":"title_camera_effect_available",
@@ -4147,7 +4150,7 @@
         },
         {
             "name":"summary_camera_effect_available",
-            "value":"视频通话时可调整美颜和 XIMAGE 风格",
+            "value":"视频通话时可调整美颜和 XMAGE 风格",
             "attr":{
                 "priority":"translate"
             }
@@ -4165,6 +4168,17 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"可调整XMAGE风格、美颜等摄像头效果",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"bootanimation_optimizing_system",
+            "value":"正在优化系统 %s"
         }
     ]
 }
