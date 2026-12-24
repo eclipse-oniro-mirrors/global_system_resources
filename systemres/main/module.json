@@ -10492,15 +10492,6 @@
                 "distributedSceneEnable": false
             },
             {
-                "name": "ohos.permission.DISABLE_SCREEN_PRIVACY_PROTECTION",
-                "grantMode": "manual_settings",
-                "availableLevel": "normal",
-                "since": "26.1.0",
-                "deprecated": "",
-                "provisionEnable": false,
-                "distributedSceneEnable": false
-            },
-            {
                 "name": "ohos.permission.ALLOW_DIRECT_BOOT",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
