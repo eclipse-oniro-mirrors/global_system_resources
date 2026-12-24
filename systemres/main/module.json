@@ -10751,6 +10751,15 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.vehicle.ACCESS_PIXEL_SERVICE",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.0.1",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.ACCESS_ADMIN_PROVISIONING",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",
