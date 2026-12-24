@@ -10760,6 +10760,15 @@
                 "distributedSceneEnable": false
             },
             {
+                "name": "ohos.permission.ACCESS_DATA_PROXY_SERVICE",
+                "grantMode": "system_grant",
+                "availableLevel": "system_basic",
+                "since": "26.1.0",
+                "deprecated": "",
+                "provisionEnable": true,
+                "distributedSceneEnable": false
+            },
+            {
                 "name": "ohos.permission.KEEP_BACKGROUND_RUNNING_WHEN_IDLE",
                 "grantMode": "system_grant",
                 "availableLevel": "system_basic",

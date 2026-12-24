@@ -4175,6 +4175,10 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"bootanimation_optimizing_system",
+            "value":"正在优化系统 %s"
         }
     ]
 }
