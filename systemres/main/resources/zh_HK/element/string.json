@@ -3569,6 +3569,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"可調整 XMAGE 風格、美顏等相機效果",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

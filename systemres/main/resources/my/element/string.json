@@ -3566,6 +3566,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"XMAGE စတိုင်များနှင့် အလှ စစ်ထုတ်မှုများကဲ့သို့ ကင်မရာ အထူးပြုလုပ်ချက်များကို ပြောင်းနိုင်ပါသည်။",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

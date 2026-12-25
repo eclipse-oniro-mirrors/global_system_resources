@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"ທ່ານສາມາດປ່ຽນເອັບເຝັກກ້ອງຖ່າຍຮູບ ເຊັ່ນ: ຮູບແບບ XMAGE ແລະ ຕົວກັ່ນຕອງຄວາມງາມ.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

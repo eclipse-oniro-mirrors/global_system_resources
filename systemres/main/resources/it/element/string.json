@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Puoi modificare gli effetti della fotocamera, come gli stili XMAGE e i filtri di bellezza.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

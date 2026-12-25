@@ -3604,6 +3604,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"カメラの効果（XMAGEスタイルやビューティーフィルターなど）を変更できます。",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"XMAGE stilleri ve güzellik filtreleri gibi kamera efektlerini değiştirebilirsiniz.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

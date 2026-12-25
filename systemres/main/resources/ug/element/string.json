@@ -3569,6 +3569,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"گۈزەللىك، XMAGE ئۇسلۇب قاتارلىق كامېرا ئۈنۈمىنى تەڭشىگىلى بولىدۇ.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

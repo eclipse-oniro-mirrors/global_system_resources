@@ -3566,6 +3566,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"คุณสามารถเปลี่ยนเอฟเฟ็กต์ของกล้องได้ เช่น สไตล์ XMAGE และฟิลเตอร์ความงาม",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

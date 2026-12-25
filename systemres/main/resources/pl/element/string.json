@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Możesz zmieniać efekty aparatu, takie jak style XMAGE i filtry upiększające.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

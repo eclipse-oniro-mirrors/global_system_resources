@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Sie können Kameraeffekte wie XMAGE-Stile und Beauty-Filter ändern.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
