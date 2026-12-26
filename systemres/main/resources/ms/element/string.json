@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Anda boleh menukarkan kesan kamera, seperti gaya XMAGE dan penapis kecantikan.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

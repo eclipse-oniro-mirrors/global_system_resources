@@ -3605,6 +3605,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"يمكنك تغيير تأثيرات الكاميرا، مثل أنماط XMAGE ومرشحات التجميل.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

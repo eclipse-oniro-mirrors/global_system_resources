@@ -2755,6 +2755,10 @@
         {
             "name":"beauty_settings",
             "value":"[TS_1294834]_Settings"
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"[TS_1308798]_You can change camera effects, such as XMAGE styles and beauty filters."
         }
     ]
 }

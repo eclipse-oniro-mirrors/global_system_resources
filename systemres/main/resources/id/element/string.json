@@ -3562,6 +3562,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Anda dapat mengubah efek kamera, seperti gaya XMAGE dan filter cantik.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

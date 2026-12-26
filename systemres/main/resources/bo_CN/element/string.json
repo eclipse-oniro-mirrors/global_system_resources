@@ -3573,6 +3573,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"XMAGE ཡི་བཟོ་ལྟ་དང་མཛེས་བཟོ་སོགས་པར་ཆས་ཀྱི་ཁྱད་ནུས་ལེགས་སྒྲིག་བྱ་ཆོག",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

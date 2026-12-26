@@ -3604,6 +3604,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"XMAGE 스타일 및 뷰티 필터와 같은 카메라 효과를 변경할 수 있습니다.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }

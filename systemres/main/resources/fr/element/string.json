@@ -3604,6 +3604,13 @@
             "attr":{
                 "priority":"translate"
             }
+        },
+        {
+            "name":"summary_camera_live_stream_effect_available",
+            "value":"Vous pouvez modifier les effets de l'appareil photo, tels que les styles XMAGE et les filtres d'embellissement.",
+            "attr":{
+                "priority":"translate"
+            }
         }
     ]
 }
