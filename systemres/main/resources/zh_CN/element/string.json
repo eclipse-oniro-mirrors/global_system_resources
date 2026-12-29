@@ -4179,6 +4179,10 @@
         {
             "name":"bootanimation_optimizing_system",
             "value":"正在优化系统 %s"
+        },
+        {
+            "name":"edm_operate_prohibit_tip",
+            "value":"企业管理策略禁止此操作"
         }
     ]
 }

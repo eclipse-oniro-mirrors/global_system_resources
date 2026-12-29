@@ -40542,6 +40542,11 @@
             "type": "string",
             "name": "bootanimation_optimizing_system",
             "order": 8023
+        },
+        {
+            "type": "string",
+            "name": "edm_operate_prohibit_tip",
+            "order": 8024
         }
     ]
 }
