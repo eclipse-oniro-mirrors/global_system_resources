@@ -2401,6 +2401,20 @@
             }
         },
         {
+            "name":"notification_screen_recording_privacy_on_overseas",
+            "value":"Privacy protection active",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"notification_screen_recording_privacy_off_overseas",
+            "value":"Privacy protection disabled",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
             "name":"notification_feature_loud_volume_tittle",
             "value":"Volume boost",
             "attr":{

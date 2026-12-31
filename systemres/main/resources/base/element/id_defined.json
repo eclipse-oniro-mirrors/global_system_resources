@@ -40547,6 +40547,16 @@
             "type": "string",
             "name": "edm_operate_prohibit_tip",
             "order": 8024
+        },
+        {
+            "type": "string",
+            "name": "notification_screen_recording_privacy_on_overseas",
+            "order": 8025
+        },
+        {
+            "type": "string",
+            "name": "notification_screen_recording_privacy_off_overseas",
+            "order": 8026
         }
     ]
 }
