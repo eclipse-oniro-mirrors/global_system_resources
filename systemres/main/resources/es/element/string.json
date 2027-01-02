@@ -800,7 +800,7 @@
         },
         {
             "name":"treeview_accessibility_node_desc",
-            "value":"Pulsar dos veces para seleccionar, pulsar dos veces y mantener pulsado y, a continuación, arrastrar para cambiar el orden",
+            "value":"Toca dos veces para seleccionar, toca dos veces y mantener pulsado y, a continuación, arrastrar para cambiar el orden",
             "attr":{
                 "priority":"translate"
             }
